@@ -1,4 +1,5 @@
 # X Marks the Spot
+Sorry, no treasure here.
 The RobotMap is a mapping that contains all of the port numbers of the sensors, actuators, and every other part of the robot we program. This mapping wires every port number into a variable name. This provides flexibility when changing wiring, makes checking the wiring easier and significantly reduces the number of magic numbers floating around. To prove that yes, the RobotMap is important, an example is provided.
 
 Here is a function for our famed and dangerous black hole shooter, which includes constants from the RobotMap.
